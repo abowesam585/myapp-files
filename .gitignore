@@ -1,0 +1,4 @@
+*
+!app/src/main/res/raw/
+!app/src/main/res/drawable/
+!.gitignore
